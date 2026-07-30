@@ -34,7 +34,7 @@ The system MUST record unresolved claims as decision gaps with an owner and stat
 
 #### Scenario: Work exceeds the approved boundary
 
-- GIVEN a proposed item is outside the brief's exclusions or introduces an unapproved decision
+- GIVEN a proposed item is listed in the brief's exclusions or introduces an unapproved decision
 - WHEN it is submitted for inclusion
 - THEN the system MUST reject it from the approved scope and retain it as deferred or out of scope
 
