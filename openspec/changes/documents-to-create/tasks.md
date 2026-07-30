@@ -32,9 +32,9 @@ Chain strategy: stacked-to-main
 
 ## Phase 2: Draft Governance Controls
 
-- [ ] 2.1 Create `artifacts/documentation-governance.md` as `Blocked` until real owners, source-of-truth locations, versioning, cadence, and decision rights are recorded.
-- [ ] 2.2 Create `artifacts/adrs/ADR-0001-documentation-authority.md` as `Draft`; require decision, owner, evidence, status, consequences, and supersession link before approval.
-- [ ] 2.3 Conduct owner review only when owners and evidence exist; record actual dispositions or blockers without approving DOCX claims by default.
+- [x] 2.1 Create `artifacts/documentation-governance.md` as `Blocked` until real owners, source-of-truth locations, versioning, cadence, and decision rights are recorded.
+- [x] 2.2 Create `artifacts/adrs/ADR-0001-documentation-authority.md` as `Draft`; require decision, owner, evidence, status, consequences, and supersession link before approval.
+- [ ] 2.3 Conduct owner review only when owners and evidence exist; record actual dispositions or blockers without approving Markdown reference claims by default.
 
 ## Phase 3: Gate First Slice and Validate
 
