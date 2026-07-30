@@ -1,0 +1,61 @@
+schema: spec-driven
+
+context: |
+  Workspace: rentalradar is documentation-only; no application source or build manifest is present.
+  Known materials: two Project Atlas DOCX documents and a Spanish documentation-planning note.
+  Stack: not yet selected.
+  Architecture: not yet implemented or verifiable from source.
+  Testing: no runner, coverage, linting, type checking, or formatter is configured.
+  Delivery: auto-chain; review budget is 400 lines.
+
+strict_tdd: false
+
+testing:
+  detected: 2026-07-30
+  strict_tdd: false
+  test_runner:
+    available: false
+    command: ""
+    framework: ""
+  layers:
+    unit: false
+    integration: false
+    e2e: false
+  coverage:
+    available: false
+    command: ""
+  quality:
+    linter:
+      available: false
+      command: ""
+    type_checker:
+      available: false
+      command: ""
+    formatter:
+      available: false
+      command: ""
+
+rules:
+  proposal:
+    - Include rollback plan for risky changes.
+    - Establish the target stack and architecture before implementation work.
+  specs:
+    - Use Given/When/Then for scenarios.
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY).
+  design:
+    - Document architecture decisions with rationale.
+    - Include sequence diagrams for complex flows.
+  tasks:
+    - Group by phase and use hierarchical numbering.
+    - Keep tasks completable in one session.
+  apply:
+    guidelines:
+      - Follow established project patterns once implementation exists.
+    tdd: false
+    test_command: ""
+  verify:
+    test_command: ""
+    build_command: ""
+    coverage_threshold: 0
+  archive:
+    - Warn before merging destructive deltas.
