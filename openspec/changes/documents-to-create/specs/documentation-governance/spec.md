@@ -6,20 +6,20 @@ Establish reviewable authority for the Project Atlas references, governed decisi
 
 ## Requirements
 
-### Requirement: DOCX Provenance and Authority Review
+### Requirement: Markdown Provenance and Authority Review
 
-The system MUST review each named Project Atlas DOCX reference before adopting any claim. Each review SHALL record source identity, version or currency, access state, reviewer, accountable owner, authority disposition, accepted/rejected/deferred claims, and conflicts.
+The system MUST review each named Project Atlas Markdown reference before adopting any claim. Each review SHALL record source identity, version or currency, access state, reviewer, accountable owner, authority disposition, accepted/rejected/deferred claims, and conflicts.
 
 #### Scenario: Both references receive owner review
 
-- GIVEN both DOCX references are accessible and an accountable owner is available
+- GIVEN both Markdown references are accessible and an accountable owner is available
 - WHEN their reviews are completed
 - THEN each review MUST record provenance and an explicit authority disposition
 - AND only owner-accepted claims MAY be adopted
 
 #### Scenario: A reference cannot be reviewed
 
-- GIVEN a DOCX reference is inaccessible, incomplete, or lacks an accountable owner
+- GIVEN a Markdown reference is inaccessible, incomplete, or lacks an accountable owner
 - WHEN authority review is attempted
 - THEN the system MUST record the blocker and treat its claims as non-authoritative
 

@@ -3,22 +3,23 @@
 | Field | Value |
 |---|---|
 | Stable ID | `RR-GOV-001` |
-| Status | `Blocked` |
-| Owner | Unassigned |
-| Approver | Not recorded |
-| Approval date | Not recorded |
+| Status | `Approved` |
+| Owner | `jorlyscfg` |
+| Approver | `jorlyscfg` |
+| Decision date | 2026-07-30 |
+| Approval date | 2026-07-30 |
 
-This record defines the governance contract, not approved governance values. It MUST remain `Blocked` until accountable people approve every required control below with traceable evidence.
+Independent maintainer decision [Engram #1233](engram://observation/1233) approves the complete governance contract below. ADR-0001 records the required authority rules and evidence but remains separately blocked from final ADR approval.
 
 ## Governance Contract
 
 | Control | Required record | Current value | Blocking condition |
 |---|---|---|---|
-| Ownership | Accountable owner and named delegate or escalation path for each governed document class | Not recorded | No real owner is assigned. |
-| Source of truth | Approved canonical location for each document class, including how non-canonical copies are identified | Not approved | No location has owner approval. |
-| Versioning | Approved version identifier, change-history rule, and compatibility or migration policy | Not approved | No versioning policy has owner approval. |
-| Review cadence | Approved review interval or event trigger, reviewer role, overdue handling, and review evidence | Not approved | No cadence or reviewer is assigned. |
-| Decision rights | Roles permitted to propose, review, approve, reject, supersede, and resolve conflicts | Not approved | No decision-rights model has owner approval. |
+| Ownership | Accountable owner for every governed class | `jorlyscfg` | Satisfied. |
+| Source of truth | Approved canonical location | `docs/`; repository-root references are evidence inputs only | Satisfied. |
+| Versioning | Version identifier and retained history | Git plus a visible version and revision history in every document | Satisfied. |
+| Review cadence | Interval, material-change trigger, reviewer, overdue handling | Quarterly and after material changes; `jorlyscfg` reviews; overdue records become `Blocked` | Satisfied. |
+| Decision rights | Propose, review, approve, reject, supersede, resolve conflicts | Contributors/AI may propose; only `jorlyscfg` decides | Satisfied. |
 
 Placeholders, repository presence, and textual inspection do not satisfy this contract.
 
@@ -28,9 +29,9 @@ Complete one row for every governed document class. Do not infer authority from 
 
 | Document class | Canonical location | Accountable owner | Version rule | Review cadence | Approval evidence | Status |
 |---|---|---|---|---|---|---|
-| Project Atlas reference authority | Pending owner decision | Unassigned | Pending owner decision | Pending owner decision | Not available | `Blocked` |
-| Product discovery baseline | Pending owner decision | Unassigned | Pending owner decision | Pending owner decision | Not available | `Blocked` |
-| Architecture decision records | Pending owner decision | Unassigned | Pending owner decision | Pending owner decision | Not available | `Blocked` |
+| Project Atlas reference authority | `docs/` | `jorlyscfg` | Git + visible version/history | Quarterly + material change | [Owner reviews](./reference-reviews/foundational-architecture-v1.md) | `Approved` |
+| Product discovery baseline | `docs/` | `jorlyscfg` | Git + visible version/history | Quarterly + material change | [Product brief](./product-brief.md) | `Blocked` |
+| Architecture decision records | `docs/` | `jorlyscfg` | Git + visible version/history | Quarterly + material change | [ADR-0001](./adrs/ADR-0001-documentation-authority.md) | `Blocked` |
 
 ## Versioning Contract
 
@@ -42,7 +43,7 @@ Before approval, the owner MUST record:
 - who may publish a new version; and
 - how stale or conflicting copies are marked non-authoritative.
 
-No versioning scheme is selected by this draft.
+Approved rule: Git records repository history; every canonical document also displays its version and revision history. A replacement uses an explicit supersession link rather than erasing history.
 
 ## Review Cadence Contract
 
@@ -53,17 +54,17 @@ Before approval, the owner MUST record:
 - the evidence that closes a review; and
 - the status applied when review is overdue or prerequisites are missing.
 
-No cadence or reviewer assignment is selected by this draft.
+Approved rule: `jorlyscfg` reviews quarterly and whenever a material change occurs. Missing or overdue review blocks current approval until evidence is recorded.
 
 ## Decision Rights Contract
 
 | Action | Required authority | Current assignment |
 |---|---|---|
-| Propose | Role authorized to submit a reviewable change with evidence | Not recorded |
-| Review | Named reviewer role independent enough for the decision's risk | Not recorded |
-| Approve or reject | Accountable decision owner with explicit approval evidence | Not recorded |
-| Supersede | Accountable owner who links the replacement and preserves history | Not recorded |
-| Resolve authority conflicts | Explicit escalation or arbitration role | Not recorded |
+| Propose | Submit a reviewable change with evidence | Contributors and AI |
+| Review | Inspect evidence and record findings | Contributors/AI may assist; `jorlyscfg` is accountable reviewer |
+| Approve or reject | Record final disposition | Only `jorlyscfg` |
+| Supersede | Link replacement and preserve history | Only `jorlyscfg` |
+| Resolve authority conflicts | Record controlling disposition | Only `jorlyscfg` |
 
 The implementation executor, textual reviewer, repository contributor, or document author is not an approver unless a real assignment is recorded separately.
 
@@ -71,23 +72,21 @@ The implementation executor, textual reviewer, repository contributor, or docume
 
 This record MUST NOT become `Approved` unless all gates pass:
 
-- [ ] Every governed document class has a real accountable owner.
-- [ ] Every canonical source-of-truth location is explicitly approved.
-- [ ] Versioning and history rules are approved.
-- [ ] Review cadence, reviewer role, and overdue behavior are approved.
-- [ ] Decision and conflict-resolution rights are approved.
-- [ ] [`ADR-0001`](./adrs/ADR-0001-documentation-authority.md) records owner-approved authority rules and evidence.
-- [ ] Real approver identity and approval date are recorded.
+- [x] Every governed document class has a real accountable owner.
+- [x] Every canonical source-of-truth location is explicitly approved.
+- [x] Versioning and history rules are approved.
+- [x] Review cadence, reviewer role, and overdue behavior are approved.
+- [x] Decision and conflict-resolution rights are approved.
+- [x] [`ADR-0001`](./adrs/ADR-0001-documentation-authority.md) records owner-approved authority rules and evidence.
+- [x] Real approver identity and approval date are recorded.
 
 ## Current Blockers
 
-- Documentation owners and approvers are unassigned.
-- Canonical source-of-truth locations are not approved.
-- Versioning, review cadence, and decision rights are unresolved in [DG-003](./decision-gaps.md#dg-003-documentation-governance-roles).
-- Project Atlas reference authority remains unresolved in [DG-002](./decision-gaps.md#dg-002-reference-ownership-and-authority).
+None. ADR-0001's separate consequence-review gate does not invalidate these approved governance controls.
 
 ## Evidence
 
+- [Engram maintainer decision #1233](engram://observation/1233) — `jorlyscfg` approved ownership/authority, `docs/`, Git plus visible version/history, quarterly/material-change review, exclusive decision rights, and the bounded Project Atlas baseline.
 - [Decision-gap register](./decision-gaps.md)
 - [Foundational architecture review](./reference-reviews/foundational-architecture-v1.md)
 - [Engineering constitution review](./reference-reviews/engineering-constitution-v1.md)
@@ -99,3 +98,4 @@ This record MUST NOT become `Approved` unless all gates pass:
 | Date | Revision | Change | Author |
 |---|---|---|---|
 | 2026-07-30 | 1 | Created generation-3 blocked governance contract; no owner, policy, decision right, or approval assigned. | Implementation executor |
+| 2026-07-30 | 2 | Recorded the independent maintainer decision approving ownership, `docs/`, Git/version history, cadence, and decision rights. Evidence: Engram #1233. | `jorlyscfg` (maintainer decision) |
