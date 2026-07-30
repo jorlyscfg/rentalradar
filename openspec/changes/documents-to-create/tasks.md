@@ -26,9 +26,9 @@ Chain strategy: stacked-to-main
 
 ## Phase 1: Draft Evidence Templates
 
-- [ ] 1.1 Create `artifacts/product-brief.md` as `Draft`; include all boundary fields, approval metadata, evidence links, revision history, and decision-gap links—no invented owner or approval.
-- [ ] 1.2 Create `artifacts/decision-gaps.md` with `DG-NNN`, claim, source, impact, owner, status, blocking scope, resolution evidence, and ADR link placeholders.
-- [ ] 1.3 Create both `artifacts/reference-reviews/*.md` templates with immutable DOCX path, currency, access, reviewer, owner, disposition, claims, conflicts, and blockers; default claims non-authoritative.
+- [x] 1.1 Create `artifacts/product-brief.md` as `Draft`; include all boundary fields, approval metadata, evidence links, revision history, and decision-gap links—no invented owner or approval.
+- [x] 1.2 Create `artifacts/decision-gaps.md` with `DG-NNN`, claim, source, impact, owner, status, blocking scope, resolution evidence, and ADR link placeholders.
+- [x] 1.3 Create both `artifacts/reference-reviews/*.md` templates with immutable Markdown path, currency, access, reviewer, owner, disposition, claims, conflicts, and blockers; default claims non-authoritative.
 
 ## Phase 2: Draft Governance Controls
 
