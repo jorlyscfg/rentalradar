@@ -2,13 +2,13 @@
 
 ## Technical Approach
 
-Create a small, Markdown-only evidence chain inside the active OpenSpec change. The two DOCX files and `todos los documentos a crear.md` remain immutable inputs, never sources of authority by default. Owner-reviewed records progressively establish product scope, reference authority, governance, decision gaps, and one first slice. No application stack, runtime, or implementation architecture is introduced.
+Create a small, Markdown-only evidence chain inside the active OpenSpec change. The two converted Markdown reference files and `todos los documentos a crear.md` remain immutable inputs, never sources of authority by default. Owner-reviewed records progressively establish product scope, reference authority, governance, decision gaps, and one first slice. No application stack, runtime, or implementation architecture is introduced.
 
 ## Architecture Decisions
 
 | Option | Tradeoff | Decision and rationale |
 |---|---|---|
-| Edit or convert DOCX sources | Convenient, but destroys source fidelity and blurs provenance | Keep originals unchanged; record review findings in separate Markdown files so rollback and audit remain possible. |
+| Edit converted Markdown references | Convenient, but destroys source fidelity and blurs provenance | Keep the faithful Markdown conversions unchanged; record review findings in separate Markdown files so rollback and audit remain possible. |
 | One consolidated document | Fewer files, but mixes evidence, decisions, and approvals | Use linked, purpose-specific artifacts so each approval and blocker is independently reviewable. |
 | Treat references as authoritative until rejected | Fast, but imports unverified claims | Default every claim to non-authoritative until an accountable owner accepts it with traceable evidence. |
 | Select several roadmap documents | Broad coverage, but violates the bounded discovery goal | Select exactly one first slice: **RentalRadar Product Charter Baseline**; defer every other candidate. |
@@ -30,13 +30,13 @@ Drafts may be reviewed independently. The product brief cannot become `Approved`
 | File | Action | Description |
 |---|---|---|
 | `openspec/changes/documents-to-create/artifacts/product-brief.md` | Create | Product boundary, success measures, exclusions, owner, approval. |
-| `openspec/changes/documents-to-create/artifacts/reference-reviews/foundational-architecture-v1.md` | Create | Provenance and claim disposition for the architecture DOCX. |
-| `openspec/changes/documents-to-create/artifacts/reference-reviews/engineering-constitution-v1.md` | Create | Provenance and claim disposition for the constitution DOCX. |
+| `openspec/changes/documents-to-create/artifacts/reference-reviews/foundational-architecture-v1.md` | Create | Provenance and claim disposition for the architecture Markdown reference. |
+| `openspec/changes/documents-to-create/artifacts/reference-reviews/engineering-constitution-v1.md` | Create | Provenance and claim disposition for the constitution Markdown reference. |
 | `openspec/changes/documents-to-create/artifacts/decision-gaps.md` | Create | Owner-addressable unresolved decisions and blockers. |
 | `openspec/changes/documents-to-create/artifacts/documentation-governance.md` | Create | Owners, source-of-truth map, versioning, cadence, and decision rights. |
 | `openspec/changes/documents-to-create/artifacts/adrs/ADR-0001-documentation-authority.md` | Create | Approval rules for evidence, authority, and supersession. |
 | `openspec/changes/documents-to-create/artifacts/first-slice.md` | Create | Sole selected slice and deferred alternatives. |
-| Both root-level `Project_Atlas_*.docx` files | Preserve | Read-only evidence inputs; never modify, replace, or relocate. |
+| Both root-level `Project_Atlas_*.md` reference files | Preserve | Read-only evidence inputs; never modify, replace, or relocate after conversion. |
 
 ## Content Contracts
 
@@ -61,9 +61,9 @@ N/A — no routing, shell, subprocess, VCS/PR automation, executable-file classi
 
 ## Migration / Rollout
 
-Roll out in dependency order: templates/drafts, authority reviews, brief and gaps, governance ADR, then first-slice approval. Stop at any blocker. Rollback removes newly created artifacts or marks approved decisions `Superseded`; original DOCX and planning inputs remain untouched. Later work requires a separate change.
+Roll out in dependency order: templates/drafts, authority reviews, brief and gaps, governance ADR, then first-slice approval. Stop at any blocker. Rollback removes newly created artifacts or marks approved decisions `Superseded`; converted Markdown references and the original planning input remain untouched. Later work requires a separate change.
 
 ## Open Questions
 
-- [ ] Who is the accountable product owner and who owns each DOCX authority decision?
+- [ ] Who is the accountable product owner and who owns each Markdown reference authority decision?
 - [ ] What review cadence and approver role will govern the baseline after publication?

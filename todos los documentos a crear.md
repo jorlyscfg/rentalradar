@@ -1,6 +1,6 @@
 Recomendaciones de Codex
 
-Estos dos documentos(Project_Atlas_Documento_Fundacional_de_Arquitectura_v1.docx, Project_Atlas_Engineering_Constitution_v1.docx) son un buen punto de partida, pero para un proyecto de esta magnitud yo no me quedaría ahí. Crearía una documentación completa de unas 200–300 páginas organizada como una verdadera especificación de plataforma. Incluiría, entre otros:
+Estos dos documentos(Project_Atlas_Documento_Fundacional_de_Arquitectura_v1.md, Project_Atlas_Engineering_Constitution_v1.md) son un buen punto de partida, pero para un proyecto de esta magnitud yo no me quedaría ahí. Crearía una documentación completa de unas 200–300 páginas organizada como una verdadera especificación de plataforma. Incluiría, entre otros:
 
 00. Vision & Product
 01. Engineering Constitution
