@@ -34,15 +34,15 @@ Chain strategy: stacked-to-main
 
 - [x] 2.1 Create `artifacts/documentation-governance.md` as `Blocked` until real owners, source-of-truth locations, versioning, cadence, and decision rights are recorded.
 - [x] 2.2 Create `artifacts/adrs/ADR-0001-documentation-authority.md` as `Draft`; require decision, owner, evidence, status, consequences, and supersession link before approval.
-- [ ] 2.3 Conduct owner review only when owners and evidence exist; record actual dispositions or blockers without approving Markdown reference claims by default.
+- [x] 2.3 Conduct owner review only when owners and evidence exist; record actual dispositions or blockers without approving Markdown reference claims by default.
 
 ## Phase 3: Gate First Slice and Validate
 
-- [ ] 3.1 Create `artifacts/first-slice.md` as `Blocked`; name only the designed candidate, defer alternatives, and require owner plus approved prerequisite links before approval.
-- [ ] 3.2 Manual negative review: missing brief field/owner, inaccessible DOCX, unsupported ADR, unresolved prerequisite, and zero/multiple selections remain `Blocked` and identify the prerequisite.
-- [ ] 3.3 Manual structural read: verify required headings, allowed statuses, unique IDs, valid relative links, exactly one selected slice, and no unreviewed claim marked approved.
+- [x] 3.1 Create `artifacts/first-slice.md` as `Blocked`; name only the designed candidate, defer alternatives, and require owner plus approved prerequisite links before approval.
+- [x] 3.2 Manual negative review: missing brief field/owner, inaccessible Markdown reference, unsupported ADR, unresolved prerequisite, and zero/multiple selections remain `Blocked` and identify the prerequisite; see [executed results](./artifacts/validation/negative-scenarios.md).
+- [x] 3.3 Manual structural read: verify required headings, allowed statuses, unique IDs, valid relative links, exactly one selected slice, and no unreviewed claim marked approved.
 
 ## Phase 4: Approval Boundary and Rollback
 
-- [ ] 4.1 Do not mark any record `Approved` until accountable owners provide real decisions, approvers, dates, and evidence; otherwise preserve `Draft`/`Blocked` states.
-- [ ] 4.2 Roll back by deleting newly created Markdown artifacts or marking real withdrawn decisions `Superseded`; never modify, replace, or relocate either root-level DOCX.
+- [x] 4.1 Do not mark any record `Approved` until accountable owners provide real decisions, approvers, dates, and evidence; otherwise preserve `Draft`/`Blocked` states.
+- [x] 4.2 Roll back by deleting newly created Markdown artifacts or marking real withdrawn decisions `Superseded`; never modify, replace, or relocate either root-level Markdown reference.
