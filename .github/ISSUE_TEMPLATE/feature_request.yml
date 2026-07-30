@@ -1,0 +1,57 @@
+name: Feature request
+description: Propose an improvement for RentalRadar
+title: "[Feature]: "
+labels:
+  - enhancement
+  - status:needs-review
+body:
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checks
+      options:
+        - label: I searched existing issues and confirmed this is not a duplicate.
+          required: true
+        - label: I understand a maintainer must add `status:approved` before a pull request can be opened.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem description
+      description: What problem or unmet need should this request address?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the expected outcome from the user's perspective.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Application
+        - Data
+        - Infrastructure
+        - Documentation
+        - CI/Workflows
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe alternatives or workarounds you considered.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add relevant examples, references, or constraints.
+    validations:
+      required: true
